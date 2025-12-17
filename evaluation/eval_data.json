@@ -1,0 +1,127 @@
+[
+  {
+    "call_id": "C1",
+    "relevance": {
+      "prof_0069": 2,
+      "prof_0079": 2,
+      "prof_0158": 1,
+      "prof_0144": 1,
+      "prof_0020": 1
+    },
+    "bm25_ranking": [
+      "prof_0109",
+      "prof_0158",
+      "prof_0069",
+      "prof_0171",
+      "prof_0187"
+    ],
+    "bm25_llm_ranking": [
+      "prof_0109",
+      "prof_0158",
+      "prof_0079",
+      "prof_0144",
+      "prof_0013"
+    ]
+  },
+
+  {
+    "call_id": "C2",
+    "relevance": {
+      "prof_0014": 2,
+      "prof_0077": 2,
+      "prof_0114": 2,
+      "prof_0158": 2,
+      "prof_0069": 2
+    },
+    "bm25_ranking": [
+      "prof_0083",
+      "prof_0109",
+      "prof_0014",
+      "prof_0158",
+      "prof_0079"
+    ],
+    "bm25_llm_ranking": [
+      "prof_0158",
+      "prof_0013",
+      "prof_0144",
+      "prof_0114",
+      "prof_0109"
+    ]
+  },
+
+  {
+    "call_id": "C3",
+    "relevance": {
+      "prof_0021": 2,
+      "prof_0050": 2,
+      "prof_0067": 2,
+      "prof_0078": 2,
+      "prof_0110": 2
+    },
+    "bm25_ranking": [
+      "prof_0109",
+      "prof_0158",
+      "prof_0168",
+      "prof_0115",
+      "prof_0111"
+    ],
+    "bm25_llm_ranking": [
+      "prof_0109",
+      "prof_0115",
+      "prof_0011",
+      "prof_0110",
+      "prof_0067"
+    ]
+  },
+
+  {
+    "call_id": "C4",
+    "relevance": {
+      "prof_0144": 2,
+      "prof_0014": 2,
+      "prof_0027": 2,
+      "prof_0045": 2,
+      "prof_0079": 1
+    },
+    "bm25_ranking": [
+      "prof_0158",
+      "prof_0069",
+      "prof_0080",
+      "prof_0168",
+      "prof_0014"
+    ],
+    "bm25_llm_ranking": [
+      "prof_0158",
+      "prof_0168",
+      "prof_0013",
+      "prof_0144",
+      "prof_0027"
+    ]
+  },
+
+  {
+    "call_id": "C5",
+    "relevance": {
+      "prof_0143": 2,
+      "prof_0180": 1,
+      "prof_0099": 2,
+      "prof_0024": 1,
+      "prof_0072": 1
+    },
+    "bm25_ranking": [
+      "prof_0083",
+      "prof_0012",
+      "prof_0105",
+      "prof_0044",
+      "prof_0168"
+    ],
+    "bm25_llm_ranking": [
+      "prof_0072",
+      "prof_0024",
+      "prof_0180",
+      "prof_0143",
+      "prof_0047"
+    ]
+  }
+
+]
